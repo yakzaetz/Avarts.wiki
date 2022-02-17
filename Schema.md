@@ -26,7 +26,7 @@
 | `activity_type` | string    | null false              |
 | `distance`      | float     | null false              |
 | `title`         | string    | null false              |
-| `path`          | array     |                         |
+| `path`          | array     | null false              |
 | `user_id`       | integer   | null false, foreign key |
 | `time_created`  | datetime  | null false              |
 | `time_updated`  | datetime  | null false              |
@@ -39,7 +39,9 @@
 |-----------------|-----------|---------------------|
 | `activity_type` | string    | null false          |
 | `date`          | date      | null false          |
-| `duration`      | hh/mm/ss  | null false          |
+| `hours`         | integer   | null false          |
+| `minutes`       | integer   | null false          |
+| `seconds`       | integer   | null false          |
 | `distance`      | float     | null false          |
 | `description`   | text      |                     |
 | `time`          | time      | null false          |
