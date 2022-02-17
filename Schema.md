@@ -1,4 +1,4 @@
-#users table
+# users table
 
 | column_name       | data-type | details                      |
 |-------------------|-----------|------------------------------|
@@ -11,3 +11,41 @@
 | `birthday`        | string    |                              |
 | `location`        | string    |                              |
 | `weight`          | integer   |                              |
+| `time_created`    | datetime  | null false                   |
+| `time_updated`    | datetime  | null false                   |
+
+- index on `name`
+- email `unique: true`
+- index on `session_token, unique: true`
+
+# routes table
+
+| column name     | data-type | details                 |
+|-----------------|-----------|-------------------------|
+| `id`            | integer   | null false              |
+| `activity_type` | string    | null false              |
+| `distance`      | float     | null false              |
+| `title`         | string    | null false              |
+| `path`          | array     |                         |
+| `user_id`       | integer   | null false, foreign key |
+| `time_created`  | datetime  | null false              |
+| `time_updated`  | datetime  | null false              |
+
+- index on `user_id`
+
+# activities table
+
+| column name     | data-type | details             |
+|-----------------|-----------|---------------------|
+| `activity_type` | string    | null false          |
+| `date`          | date      | null false          |
+| `duration`      | hh/mm/ss  | null false          |
+| `distance`      | float     | null false          |
+| `description`   | text      |                     |
+| `time`          | time      | null false          |
+| `time_created`  | datetime  | null false          |
+| `time_updated`  | datetime  | null false          |
+| `title`         | string    | null false          |
+| `user_id`       | integer   | null false, indexed |
+
+- index on `user_id`
