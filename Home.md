@@ -3,4 +3,4 @@ Welcome to the Avarts wiki!
 - [MVP list](https://github.com/yakzaetz/Avarts/wiki/MVP-List)
 - [Schema](https://github.com/yakzaetz/Avarts/wiki/Schema)
 - [Backend routes](https://github.com/yakzaetz/Avarts/wiki/Backend-routes)
-- [State]
+- [State](https://github.com/yakzaetz/Avarts/wiki/State)
