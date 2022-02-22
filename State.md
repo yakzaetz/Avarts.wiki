@@ -15,7 +15,7 @@ State
            password_digest:
            session_token:
        },
-       1: {
+       2: {
            id: 1,
            email: "person1@gmail.com",
            name: "Person One",
@@ -26,7 +26,7 @@ State
            password_digest:
            session_token:
        },
-       1: {
+       3: {
            id: 1,
            email: "person1@gmail.com",
            name: "Person One",
@@ -52,8 +52,8 @@ State
            title: 
            description:
        },
-       1: {
-           id: 1,
+       2: {
+           id: 2,
            authorId: 1,
            activity_type:
            date:
@@ -65,8 +65,8 @@ State
            title: 
            description:
        },
-       1: {
-           id: 1,
+       3: {
+           id: 3,
            authorId: 1,
            activity_type:
            date:
@@ -86,13 +86,13 @@ State
           path:
           user_id:
         }
-        1: {
+        2: {
           distance:
           title:
           path:
           user_id:
         }
-        1: {
+        3: {
           distance:
           title:
           path:
