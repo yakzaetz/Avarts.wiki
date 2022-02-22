@@ -4,4 +4,4 @@ Welcome to the Avarts wiki!
 - [Schema](https://github.com/yakzaetz/Avarts/wiki/Schema)
 - [Backend routes](https://github.com/yakzaetz/Avarts/wiki/Backend-routes)
 - [State](https://github.com/yakzaetz/Avarts/wiki/State)
-- [Frontend Routes]
+- [Frontend Routes](https://github.com/yakzaetz/Avarts/wiki/Frontend-Routes)
