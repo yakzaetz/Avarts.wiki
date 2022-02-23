@@ -16,7 +16,7 @@
 
 - index on users `name`
 - email `unique: true`
-- index on `session_token, unique: true`
+- index on users `session_token, unique: true`
 
 # `routes`
 
@@ -31,7 +31,7 @@
 | `time_created`  | datetime  | null false              |
 | `time_updated`  | datetime  | null false              |
 
-- index on routes `user_id`
+- index on users `user_id`
 
 # `activities`
 
@@ -50,4 +50,4 @@
 | `title`         | string    | null false          |
 | `user_id`       | integer   | null false, indexed |
 
-- index on activities `user_id`
+- index on users `user_id`
