@@ -1,4 +1,4 @@
-# users
+# `users`
 
 | column_name       | data-type | details                      |
 |-------------------|-----------|------------------------------|
@@ -18,7 +18,7 @@
 - email `unique: true`
 - index on `session_token, unique: true`
 
-# routes
+# `routes`
 
 | column name     | data-type | details                 |
 |-----------------|-----------|-------------------------|
@@ -33,7 +33,7 @@
 
 - index on routes `user_id`
 
-# activities
+# `activities`
 
 | column name     | data-type | details             |
 |-----------------|-----------|---------------------|
