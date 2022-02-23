@@ -1,4 +1,4 @@
-# users table
+# users
 
 | column_name       | data-type | details                      |
 |-------------------|-----------|------------------------------|
@@ -14,11 +14,11 @@
 | `time_created`    | datetime  | null false                   |
 | `time_updated`    | datetime  | null false                   |
 
-- index on `name`
+- index on users `name`
 - email `unique: true`
 - index on `session_token, unique: true`
 
-# routes table
+# routes
 
 | column name     | data-type | details                 |
 |-----------------|-----------|-------------------------|
@@ -31,9 +31,9 @@
 | `time_created`  | datetime  | null false              |
 | `time_updated`  | datetime  | null false              |
 
-- index on `user_id`
+- index on routes `user_id`
 
-# activities table
+# activities
 
 | column name     | data-type | details             |
 |-----------------|-----------|---------------------|
@@ -50,4 +50,4 @@
 | `title`         | string    | null false          |
 | `user_id`       | integer   | null false, indexed |
 
-- index on `user_id`
+- index on activities `user_id`
