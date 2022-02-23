@@ -17,7 +17,6 @@
 
 `Routes` 
 
-- `GET, /api/users/:id/routes` - gets the routes that a specific user created
 - `GET, /api/routes/:id` - gets all routes
 - `POST, /api/routes` - creates a route
 - `PATCH, /api/routes/:id` - edits a specific route
