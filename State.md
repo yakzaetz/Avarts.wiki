@@ -12,8 +12,6 @@ State
            birthday:
            location:
            weight:
-           password_digest:
-           session_token:
        },
        2: {
            id: 1,
@@ -23,8 +21,6 @@ State
            birthday:
            location:
            weight:
-           password_digest:
-           session_token:
        },
        3: {
            id: 1,
@@ -34,8 +30,6 @@ State
            birthday:
            location:
            weight:
-           password_digest:
-           session_token:
        },
     },
      activities: {
