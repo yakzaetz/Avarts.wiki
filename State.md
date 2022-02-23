@@ -36,7 +36,7 @@ State
        1: {
            id: 1,
            authorId: 1,
-           activity_type:
+           activityType:
            date:
            time:
            hours:
@@ -49,7 +49,7 @@ State
        2: {
            id: 2,
            authorId: 1,
-           activity_type:
+           activityYype:
            date:
            time:
            hours:
@@ -62,7 +62,7 @@ State
        3: {
            id: 3,
            authorId: 1,
-           activity_type:
+           activityType:
            date:
            time:
            hours:
@@ -78,19 +78,19 @@ State
           distance:
           title:
           path:
-          user_id:
+          userId:
         }
         2: {
           distance:
           title:
           path:
-          user_id:
+          userId:
         }
         3: {
           distance:
           title:
           path:
-          user_id:
+          userId:
         }
      }
    },
