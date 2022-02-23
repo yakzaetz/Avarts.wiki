@@ -1,3 +1,7 @@
+* `GET /` - `StaticPagesController#root`
+
+## API Endpoints
+
 `Users`
 
 - `GET, /api/users` - list of users
