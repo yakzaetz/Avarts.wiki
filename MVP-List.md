@@ -1,3 +1,5 @@
+This is a clone of Strava, which is a social media platform where users can track their progress and encourage others.
+
 MVP List
 
 - 
