@@ -32,6 +32,7 @@
 | `time_updated`  | datetime  | null false              |
 
 - index on users `user_id`
+// `path` is going to hold nested arrays of positions that are made of `latitude` and `longitude`
 
 # `activities`
 
